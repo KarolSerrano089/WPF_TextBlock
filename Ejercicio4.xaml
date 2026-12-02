@@ -7,6 +7,14 @@
         mc:Ignorable="d"
         Title="Ejercicio4" Height="450" Width="800">
     <Grid>
-
+        <TextBlock Margin="10" Foreground="Red" TextWrapping="Wrap" FontSize="15">
+            <Run Text="Primera línea en rojo con una palabra en "/>
+            <Run Text="negrita" FontWeight="Bold" Foreground="DarkRed"/>
+            <Run Text=" sin cortes."/>
+            <LineBreak/>
+            <Run Text="Segunda línea en color azul." Foreground="Blue"/>
+            <LineBreak/>
+            <Run Text="Tercera línea en color verde." Foreground="Green"/>
+        </TextBlock>
     </Grid>
 </Window>

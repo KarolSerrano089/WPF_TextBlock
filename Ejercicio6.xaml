@@ -7,6 +7,14 @@
         mc:Ignorable="d"
         Title="Ejercicio6" Height="450" Width="800">
     <Grid>
-
+        <TextBlock Margin="15" FontSize="15" TextWrapping="Wrap" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Run Text="Ventana con icono local "/>
+            <Image Source="/resources/oso-panda.ico" Width="20" Height="20" Margin="0,0,8,0" VerticalAlignment="Center"/>
+            <Run Text=" y enlace a "/>
+            <Hyperlink NavigateUri="https://learn.microsoft.com/dotnet/desktop/wpf/"
+                       RequestNavigate="Hyperlink_RequestNavigate">
+                Microsoft Learn (WPF)
+            </Hyperlink>
+        </TextBlock>
     </Grid>
 </Window>

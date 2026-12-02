@@ -7,6 +7,12 @@
         mc:Ignorable="d"
         Title="Ejercicio5" Height="450" Width="800">
     <Grid>
-
+        <TextBlock Margin="15" FontSize="15" TextWrapping="Wrap" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Run Text="Visita la documentación de "/>
+            <Hyperlink NavigateUri="https://learn.microsoft.com/dotnet/desktop/wpf/"
+                       RequestNavigate="Hyperlink_RequestNavigate">
+                Microsoft Learn (WPF)
+            </Hyperlink>
+        </TextBlock>
     </Grid>
 </Window>

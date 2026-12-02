@@ -20,5 +20,11 @@ namespace WPF_TextBlock
         {
             InitializeComponent();
         }
+        private void BotonSinTry_Click(object sender, RoutedEventArgs e)
+        {
+            int[] numeros = new int[3];
+            // Índice 5 está fuera del rango (0..2): lanza IndexOutOfRangeException no controlada
+            numeros[5] = 100;
+        }
     }
 }

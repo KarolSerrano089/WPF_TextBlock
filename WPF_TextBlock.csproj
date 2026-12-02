@@ -8,4 +8,12 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="resources\oso-panda.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="resources\oso-panda.ico" />
+  </ItemGroup>
+
 </Project>

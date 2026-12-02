@@ -7,6 +7,20 @@
         mc:Ignorable="d"
         Title="Ejercicio8" Height="450" Width="800">
     <Grid>
-
+        <TextBlock Margin="15" FontSize="15" TextWrapping="Wrap" VerticalAlignment="Center">
+            <Span Foreground="Teal" FontWeight="SemiBold">
+                <Run Text="Este es un ejemplo de cómo "/>
+                <Run Text="Span" FontStyle="Italic"/>
+                <Run Text=" permite incluir diferentes elementos, como un "/>
+                <Hyperlink NavigateUri="https://learn.microsoft.com/dotnet/desktop/wpf/"
+                           RequestNavigate="Hyperlink_RequestNavigate">
+                    enlace
+                </Hyperlink>
+                <Run Text=". "/>
+            </Span>
+            <Run Text="Run solo aplica estilos a su propio texto."
+                 Foreground="Crimson"
+                 FontWeight="Bold"/>
+        </TextBlock>
     </Grid>
 </Window>

@@ -20,5 +20,14 @@ namespace WPF_TextBlock
         {
             InitializeComponent();
         }
+        private void BotonContacto_Click(object sender, RoutedEventArgs e)
+        {
+            MessageBox.Show(
+                "Contacto: soporte@ejemplo.es\nTeléfono: 900 123 456",
+                "Información de contacto",
+                MessageBoxButton.OK,
+                MessageBoxImage.Information
+            );
+        }
     }
 }

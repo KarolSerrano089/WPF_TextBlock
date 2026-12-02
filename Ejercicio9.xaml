@@ -7,6 +7,15 @@
         mc:Ignorable="d"
         Title="Ejercicio9" Height="450" Width="800">
     <Grid>
+        <Label HorizontalAlignment="Center" VerticalAlignment="Center" Padding="12">
+            <StackPanel Orientation="Vertical">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,10">
+                    <Image Source="/resources/oso-panda.ico" Width="20" Height="20" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                    <TextBlock Text="Información de contacto" FontSize="15" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                </StackPanel>
 
+                <Button Content="Mostrar contacto" Padding="10,5" HorizontalAlignment="Center" Click="BotonContacto_Click"/>
+            </StackPanel>
+        </Label>
     </Grid>
 </Window>
