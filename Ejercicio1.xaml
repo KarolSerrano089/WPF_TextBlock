@@ -1,0 +1,20 @@
+﻿<Window x:Class="WPF_TextBlock.Ejercicio1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_TextBlock"
+        mc:Ignorable="d"
+        Title="Ejercicio1" Height="450" Width="800">
+    <Grid>
+        <Button FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button.Content>
+                <WrapPanel>
+                    <TextBlock Text="Primer texto " Foreground="Green" />
+                    <TextBlock Text="Segundo texto " Foreground="Blue" />
+                    <TextBlock Text="Tercer texto" />
+                </WrapPanel>
+            </Button.Content>
+        </Button>
+    </Grid>
+</Window>
